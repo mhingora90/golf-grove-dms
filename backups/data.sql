@@ -4,7 +4,7 @@ SET session_replication_role = replica;
 -- PostgreSQL database dump
 --
 
--- \restrict Vv0ocRaQalyag4asPIfS48r7hy2WeQXHjGCASl7zdHigNyy5cqZ9lN3oaK4bX87
+-- \restrict MeVMHYCsXUFGpNXddmWQ273SgGZvwfm0lOKVT4QnjGgnvkwvsBFxXbwqjLOm0Qu
 
 -- Dumped from database version 17.6
 -- Dumped by pg_dump version 17.6
@@ -60,11 +60,11 @@ INSERT INTO "auth"."users" ("instance_id", "id", "aud", "role", "email", "encryp
 	('00000000-0000-0000-0000-000000000000', 'b4e35e4c-122f-439a-8560-5dc48e878515', 'authenticated', 'authenticated', 'tmp-con-1777418216355@boqtest.internal', '$2a$10$TtsYcEXRZwysuZokMHNFLeP5DHpcQ16e/l7GcWtwe5IWP4BhTsGi6', '2026-04-28 23:16:57.002034+00', NULL, '', NULL, '', NULL, '', '', NULL, '2026-04-28 23:16:57.495723+00', '{"provider": "email", "providers": ["email"]}', '{"email_verified": true}', NULL, '2026-04-28 23:16:56.997367+00', '2026-04-28 23:16:57.498938+00', NULL, NULL, '', '', NULL, '', 0, NULL, '', NULL, false, NULL, false),
 	('00000000-0000-0000-0000-000000000000', '50a0fe5b-fcd7-4f02-a97b-df58bbc7bd0b', 'authenticated', 'authenticated', 'tmp-con-1777418181857@boqtest.internal', '$2a$10$HeADhQLDbfmt4MndNzABqejw0megvePgxXD.cmekWNsk3ANftDk76', '2026-04-28 23:16:22.52923+00', NULL, '', NULL, '', NULL, '', '', NULL, NULL, '{"provider": "email", "providers": ["email"]}', '{"email_verified": true}', NULL, '2026-04-28 23:16:22.525195+00', '2026-04-28 23:16:22.530536+00', NULL, NULL, '', '', NULL, '', 0, NULL, '', NULL, false, NULL, false),
 	('00000000-0000-0000-0000-000000000000', '3f73faec-d702-413c-897c-cb0acf016e69', 'authenticated', 'authenticated', 'tmp-ctr-1777418216355@boqtest.internal', '$2a$10$Uf6CTsEYIiTq.0ODm1J3d.AbIp9TrLuiHj5gAegRDd6/nj2g2ZfuG', '2026-04-28 23:16:57.779163+00', NULL, '', NULL, '', NULL, '', '', NULL, '2026-04-28 23:16:58.254779+00', '{"provider": "email", "providers": ["email"]}', '{"email_verified": true}', NULL, '2026-04-28 23:16:57.774127+00', '2026-04-28 23:16:58.256881+00', NULL, NULL, '', '', NULL, '', 0, NULL, '', NULL, false, NULL, false),
+	('00000000-0000-0000-0000-000000000000', '55826e6e-bbb7-40e0-b83b-68fc0d1f629f', 'authenticated', 'authenticated', 'info@regent-developments.com', '$2a$10$5Jp5PqsKFeZW5/7mDArfnupJyNhhIZ8FIhnv6OpkO8gtW/CDButce', '2026-05-22 11:33:03.582143+00', NULL, '', NULL, '', NULL, '', '', NULL, '2026-11-27 08:32:00.624584+00', '{"provider": "email", "providers": ["email"]}', '{"sub": "55826e6e-bbb7-40e0-b83b-68fc0d1f629f", "role": "pending", "email": "info@regent-developments.com", "company": "Regent Star Property Developments LLC", "full_name": "Swizel Fernandes", "email_verified": true, "phone_verified": false, "requested_role": "admin"}', NULL, '2026-05-22 11:33:03.553888+00', '2026-11-30 11:27:45.904588+00', NULL, NULL, '', '', NULL, '', 0, NULL, '', NULL, false, NULL, false),
 	('00000000-0000-0000-0000-000000000000', 'dd029724-9c3c-4d60-8035-8680f6f559c8', 'authenticated', 'authenticated', 'abhishek@regent-developments.com', '$2a$10$vFpb81yU8oQBzbqgF4qEm.3bLKnGxQm8Ae.IjB53lGiaFVYAaUSYe', '2026-06-10 09:06:14.738063+00', NULL, '', NULL, '', NULL, '', '', NULL, '2026-06-10 11:25:25.234358+00', '{"provider": "email", "providers": ["email"]}', '{"sub": "dd029724-9c3c-4d60-8035-8680f6f559c8", "role": "pending", "email": "abhishek@regent-developments.com", "company": "Regent Star Property Developments LLC", "full_name": "Abhishek Siroya", "email_verified": true, "phone_verified": false, "requested_role": "developer"}', NULL, '2026-06-10 09:06:14.666298+00', '2026-08-26 13:01:43.120019+00', NULL, NULL, '', '', NULL, '', 0, NULL, '', NULL, false, NULL, false),
 	('00000000-0000-0000-0000-000000000000', '80540e72-d570-496b-a89f-ac950b9bb0b7', 'authenticated', 'authenticated', 'rls-admin-1780768888689-ry1wum@test.local', '$2a$10$vs.Jh8jYaD.25gzNAD3QTug/xtBCLrXNIFUg3M5k1mHW4Jgkia6PS', '2026-06-06 18:01:29.983819+00', NULL, '', NULL, '', NULL, '', '', NULL, '2026-06-06 18:01:30.601959+00', '{"provider": "email", "providers": ["email"]}', '{"email_verified": true}', NULL, '2026-06-06 18:01:29.958263+00', '2026-06-06 18:01:30.643422+00', NULL, NULL, '', '', NULL, '', 0, NULL, '', NULL, false, NULL, false),
 	('00000000-0000-0000-0000-000000000000', 'e595f7ee-f2c4-43f6-9ecd-6b928158f605', 'authenticated', 'authenticated', 'rls-admin-1780768941602-3o3rs7@test.local', '$2a$10$4uSZkMfUiMiaQ5KyTHqcDOXQHRMDTo5GUkhuSzgBko/tFpUzkMOxS', '2026-06-06 18:02:22.929225+00', NULL, '', NULL, '', NULL, '', '', NULL, '2026-06-06 18:02:23.462046+00', '{"provider": "email", "providers": ["email"]}', '{"email_verified": true}', NULL, '2026-06-06 18:02:22.897894+00', '2026-06-06 18:02:23.4705+00', NULL, NULL, '', '', NULL, '', 0, NULL, '', NULL, false, NULL, false),
 	('00000000-0000-0000-0000-000000000000', '4daa0155-c7aa-4014-9db5-c8431bd4d87d', 'authenticated', 'authenticated', 'test.admin@golfgrove.test', '$2a$10$0esVpqdQcjKjGxGaJKrYx.gS7IUVn.PlNeYLN8W/JPM3xucQmRsD.', '2026-06-05 21:19:44.156034+00', NULL, '', NULL, '', NULL, '', '', NULL, '2026-06-05 21:37:41.226284+00', '{"provider": "email", "providers": ["email"]}', '{"email_verified": true}', NULL, '2026-06-05 21:19:44.128411+00', '2026-06-05 21:37:41.263108+00', NULL, NULL, '', '', NULL, '', 0, NULL, '', NULL, false, NULL, false),
-	('00000000-0000-0000-0000-000000000000', '55826e6e-bbb7-40e0-b83b-68fc0d1f629f', 'authenticated', 'authenticated', 'info@regent-developments.com', '$2a$10$5Jp5PqsKFeZW5/7mDArfnupJyNhhIZ8FIhnv6OpkO8gtW/CDButce', '2026-05-22 11:33:03.582143+00', NULL, '', NULL, '', NULL, '', '', NULL, '2026-11-27 08:32:00.624584+00', '{"provider": "email", "providers": ["email"]}', '{"sub": "55826e6e-bbb7-40e0-b83b-68fc0d1f629f", "role": "pending", "email": "info@regent-developments.com", "company": "Regent Star Property Developments LLC", "full_name": "Swizel Fernandes", "email_verified": true, "phone_verified": false, "requested_role": "admin"}', NULL, '2026-05-22 11:33:03.553888+00', '2026-11-27 08:32:00.707764+00', NULL, NULL, '', '', NULL, '', 0, NULL, '', NULL, false, NULL, false),
 	('00000000-0000-0000-0000-000000000000', '277776f4-15be-4135-8019-9dfea7623607', 'authenticated', 'authenticated', 'rls-sales-1780768890813-neb55b@test.local', '$2a$10$XfD2dK26g3k7J2Xu6Ql9gOvbFpERoWL4PeJtolSCOZmygmLXDpWaG', '2026-06-06 18:01:31.968516+00', NULL, '', NULL, '', NULL, '', '', NULL, '2026-06-06 18:01:32.411259+00', '{"provider": "email", "providers": ["email"]}', '{"email_verified": true}', NULL, '2026-06-06 18:01:31.965666+00', '2026-06-06 18:01:32.413353+00', NULL, NULL, '', '', NULL, '', 0, NULL, '', NULL, false, NULL, false),
 	('00000000-0000-0000-0000-000000000000', 'f5e42d1e-8704-4f28-bbfc-d861f4bfb873', 'authenticated', 'authenticated', 'rls-admin-1780768963454-vrx2au@test.local', '$2a$10$K/dOUaQNLhwZiEXScNvEq.nNCCqxWwHhRcB8TPA32e49Lqp/qW00i', '2026-06-06 18:02:44.608644+00', NULL, '', NULL, '', NULL, '', '', NULL, '2026-06-06 18:02:45.068417+00', '{"provider": "email", "providers": ["email"]}', '{"email_verified": true}', NULL, '2026-06-06 18:02:44.605928+00', '2026-06-06 18:02:45.072875+00', NULL, NULL, '', '', NULL, '', 0, NULL, '', NULL, false, NULL, false),
 	('00000000-0000-0000-0000-000000000000', '477e7ff2-36a2-4d03-a752-fcf29d0ce28c', 'authenticated', 'authenticated', 'mention-1780768960193@test.local', '$2a$10$J5tSBAgscivmMlxqnyedMuTnhe9r57cPUJEYzwTLQhQu/N6GZYDiq', '2026-06-06 18:02:41.9054+00', NULL, '', NULL, '', NULL, '', '', NULL, NULL, '{"provider": "email", "providers": ["email"]}', '{"email_verified": true}', NULL, '2026-06-06 18:02:41.90247+00', '2026-06-06 18:02:41.906141+00', NULL, NULL, '', '', NULL, '', 0, NULL, '', NULL, false, NULL, false),
@@ -620,7 +620,6 @@ INSERT INTO "auth"."sessions" ("id", "user_id", "created_at", "updated_at", "fac
 	('bc8a035d-47ca-4da9-a5bc-4f6e417f78d4', '55826e6e-bbb7-40e0-b83b-68fc0d1f629f', '2026-07-02 14:27:18.801981+00', '2026-09-24 13:51:34.256789+00', NULL, 'aal1', NULL, '2026-09-24 13:51:34.256678', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36', '86.98.88.254', NULL, NULL, NULL, NULL, NULL),
 	('6cfef168-505d-42ca-a7ba-c6640570d1e4', '4936665c-b65b-4f93-ac4d-09770a578ea5', '2026-08-27 13:03:08.925161+00', '2026-11-09 21:44:39.00223+00', NULL, 'aal1', NULL, '2026-11-09 21:44:39.002114', 'Mozilla/5.0 (iPhone; CPU iPhone OS 26_6_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/151.0.7922.112 Mobile/15E148 Safari/604.1', '5.31.143.202', NULL, NULL, NULL, NULL, NULL),
 	('9ebea3de-29d7-41a1-8c59-afa30d947ba5', '4936665c-b65b-4f93-ac4d-09770a578ea5', '2026-06-29 15:21:02.328991+00', '2026-07-07 15:03:22.32627+00', NULL, 'aal1', NULL, '2026-07-07 15:03:22.324164', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36', '86.98.88.254', NULL, NULL, NULL, NULL, NULL),
-	('20d5cad5-0b02-4679-98cb-b027d06b0d10', '55826e6e-bbb7-40e0-b83b-68fc0d1f629f', '2026-11-27 08:32:00.624691+00', '2026-11-27 08:32:00.624691+00', NULL, 'aal1', NULL, NULL, 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36', '83.110.22.53', NULL, NULL, NULL, NULL, NULL),
 	('9af9af27-3e5e-4638-9c9b-5ec803f6064c', '4936665c-b65b-4f93-ac4d-09770a578ea5', '2026-07-02 14:45:26.122361+00', '2026-07-02 20:15:40.732777+00', NULL, 'aal1', NULL, '2026-07-02 20:15:40.731988', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36', '2.51.74.110', NULL, NULL, NULL, NULL, NULL),
 	('6619dd6d-90b6-4ec4-a5b3-d7c5ad31eb32', '4936665c-b65b-4f93-ac4d-09770a578ea5', '2026-07-02 21:00:41.745934+00', '2026-07-02 21:00:41.745934+00', NULL, 'aal1', NULL, NULL, 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36', '2.51.74.110', NULL, NULL, NULL, NULL, NULL),
 	('2a528764-25d3-41d1-abf6-b2968ffd14a6', '4936665c-b65b-4f93-ac4d-09770a578ea5', '2026-07-02 21:09:49.843459+00', '2026-07-02 21:09:49.843459+00', NULL, 'aal1', NULL, NULL, 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36', '2.51.74.110', NULL, NULL, NULL, NULL, NULL),
@@ -628,6 +627,7 @@ INSERT INTO "auth"."sessions" ("id", "user_id", "created_at", "updated_at", "fac
 	('f5c198cf-0405-412d-a162-a29dfa3ffd00', '4936665c-b65b-4f93-ac4d-09770a578ea5', '2026-07-02 21:15:09.882559+00', '2026-07-03 14:42:02.737916+00', NULL, 'aal1', NULL, '2026-07-03 14:42:02.737804', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36', '86.98.88.254', NULL, NULL, NULL, NULL, NULL),
 	('46060d65-14ab-440e-b9a8-f9cd6fce9d08', '4936665c-b65b-4f93-ac4d-09770a578ea5', '2026-07-05 11:05:12.460776+00', '2026-07-28 12:29:03.563984+00', NULL, 'aal1', NULL, '2026-07-28 12:29:03.563865', 'Mozilla/5.0 (iPhone; CPU iPhone OS 26_5_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/137.0.7151.79 Mobile/15E148 Safari/604.1', '31.218.185.30', NULL, NULL, NULL, NULL, NULL),
 	('788ebd35-c934-443c-9e20-2422f4bf69b7', '4936665c-b65b-4f93-ac4d-09770a578ea5', '2026-05-27 22:00:53.274168+00', '2026-11-27 18:28:46.336559+00', NULL, 'aal1', NULL, '2026-11-27 18:28:46.336451', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36', '86.99.195.186', NULL, NULL, NULL, NULL, NULL),
+	('20d5cad5-0b02-4679-98cb-b027d06b0d10', '55826e6e-bbb7-40e0-b83b-68fc0d1f629f', '2026-11-27 08:32:00.624691+00', '2026-11-30 11:27:45.930116+00', NULL, 'aal1', NULL, '2026-11-30 11:27:45.929423', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36', '83.110.22.53', NULL, NULL, NULL, NULL, NULL),
 	('16f02df7-f7e1-49e0-b3f9-f6f2dd1f5915', '55826e6e-bbb7-40e0-b83b-68fc0d1f629f', '2026-10-13 06:36:29.939574+00', '2026-11-18 05:44:19.191671+00', NULL, 'aal1', NULL, '2026-11-18 05:44:19.191558', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36', '83.110.22.53', NULL, NULL, NULL, NULL, NULL);
 
 
@@ -2365,11 +2365,16 @@ INSERT INTO "auth"."refresh_tokens" ("instance_id", "id", "token", "user_id", "r
 	('00000000-0000-0000-0000-000000000000', 1431, 'vfcfjsk44sdi', '4936665c-b65b-4f93-ac4d-09770a578ea5', true, '2026-11-23 12:26:03.961991+00', '2026-11-23 14:26:15.968154+00', '5pc53hrvrtyh', '788ebd35-c934-443c-9e20-2422f4bf69b7'),
 	('00000000-0000-0000-0000-000000000000', 1432, 'mr6mjqfo3ker', '4936665c-b65b-4f93-ac4d-09770a578ea5', true, '2026-11-23 14:26:15.981048+00', '2026-11-23 16:02:41.336936+00', 'vfcfjsk44sdi', '788ebd35-c934-443c-9e20-2422f4bf69b7'),
 	('00000000-0000-0000-0000-000000000000', 1433, 'v2oj6sedvhev', '4936665c-b65b-4f93-ac4d-09770a578ea5', true, '2026-11-23 16:02:41.349254+00', '2026-11-25 18:58:39.535466+00', 'mr6mjqfo3ker', '788ebd35-c934-443c-9e20-2422f4bf69b7'),
-	('00000000-0000-0000-0000-000000000000', 1435, 'g7rwiebyatmb', '55826e6e-bbb7-40e0-b83b-68fc0d1f629f', false, '2026-11-27 08:32:00.67466+00', '2026-11-27 08:32:00.67466+00', NULL, '20d5cad5-0b02-4679-98cb-b027d06b0d10'),
 	('00000000-0000-0000-0000-000000000000', 1434, 'hctd6ci2jfij', '4936665c-b65b-4f93-ac4d-09770a578ea5', true, '2026-11-25 18:58:39.565544+00', '2026-11-27 09:52:19.140657+00', 'v2oj6sedvhev', '788ebd35-c934-443c-9e20-2422f4bf69b7'),
 	('00000000-0000-0000-0000-000000000000', 1436, 'agjig6xy72rk', '4936665c-b65b-4f93-ac4d-09770a578ea5', true, '2026-11-27 09:52:19.161376+00', '2026-11-27 15:20:30.08574+00', 'hctd6ci2jfij', '788ebd35-c934-443c-9e20-2422f4bf69b7'),
 	('00000000-0000-0000-0000-000000000000', 1437, 'bheg2oyg336y', '4936665c-b65b-4f93-ac4d-09770a578ea5', true, '2026-11-27 15:20:30.098653+00', '2026-11-27 18:28:46.281606+00', 'agjig6xy72rk', '788ebd35-c934-443c-9e20-2422f4bf69b7'),
-	('00000000-0000-0000-0000-000000000000', 1438, 'nxwfw7zx7yuh', '4936665c-b65b-4f93-ac4d-09770a578ea5', false, '2026-11-27 18:28:46.312266+00', '2026-11-27 18:28:46.312266+00', 'bheg2oyg336y', '788ebd35-c934-443c-9e20-2422f4bf69b7');
+	('00000000-0000-0000-0000-000000000000', 1438, 'nxwfw7zx7yuh', '4936665c-b65b-4f93-ac4d-09770a578ea5', false, '2026-11-27 18:28:46.312266+00', '2026-11-27 18:28:46.312266+00', 'bheg2oyg336y', '788ebd35-c934-443c-9e20-2422f4bf69b7'),
+	('00000000-0000-0000-0000-000000000000', 1435, 'g7rwiebyatmb', '55826e6e-bbb7-40e0-b83b-68fc0d1f629f', true, '2026-11-27 08:32:00.67466+00', '2026-11-30 07:08:50.367067+00', NULL, '20d5cad5-0b02-4679-98cb-b027d06b0d10'),
+	('00000000-0000-0000-0000-000000000000', 1439, 'g34vryvsayiv', '55826e6e-bbb7-40e0-b83b-68fc0d1f629f', true, '2026-11-30 07:08:50.397542+00', '2026-11-30 08:07:44.788387+00', 'g7rwiebyatmb', '20d5cad5-0b02-4679-98cb-b027d06b0d10'),
+	('00000000-0000-0000-0000-000000000000', 1440, 'h4ygpouzs7w3', '55826e6e-bbb7-40e0-b83b-68fc0d1f629f', true, '2026-11-30 08:07:44.812591+00', '2026-11-30 09:15:26.129645+00', 'g34vryvsayiv', '20d5cad5-0b02-4679-98cb-b027d06b0d10'),
+	('00000000-0000-0000-0000-000000000000', 1441, 'zvkq2sbajd5n', '55826e6e-bbb7-40e0-b83b-68fc0d1f629f', true, '2026-11-30 09:15:26.15154+00', '2026-11-30 10:27:12.076618+00', 'h4ygpouzs7w3', '20d5cad5-0b02-4679-98cb-b027d06b0d10'),
+	('00000000-0000-0000-0000-000000000000', 1442, '4xrw7ceurfct', '55826e6e-bbb7-40e0-b83b-68fc0d1f629f', true, '2026-11-30 10:27:12.103092+00', '2026-11-30 11:27:45.865696+00', 'zvkq2sbajd5n', '20d5cad5-0b02-4679-98cb-b027d06b0d10'),
+	('00000000-0000-0000-0000-000000000000', 1443, 'xiyh55qkter6', '55826e6e-bbb7-40e0-b83b-68fc0d1f629f', false, '2026-11-30 11:27:45.888617+00', '2026-11-30 11:27:45.888617+00', '4xrw7ceurfct', '20d5cad5-0b02-4679-98cb-b027d06b0d10');
 
 
 --
@@ -3053,10 +3058,10 @@ INSERT INTO "public"."units" ("id", "unit_no", "floor", "unit_type", "area_sqft"
 	('707a5581-141e-4947-a063-7812e2e775b0', '110', 1, 'Studio', 413.01, 614000, '2026-05-24 11:37:24.709528+00', '00000000-0000-0000-0000-000000000001', false, 'sold'),
 	('b557d0f8-4ada-4a75-b1c5-11c9a02aeb69', '101', 1, 'Studio', 406.21, 586000, '2026-05-24 11:37:24.709528+00', '00000000-0000-0000-0000-000000000001', false, 'sold'),
 	('89d739de-b06d-44e6-bc88-c0f24e4c1ac4', '403', 4, '2BHK - Normal', 986, 2310000, '2026-05-09 09:55:04.469112+00', '00000000-0000-0000-0000-000000000002', false, 'reserved'),
+	('cf4fe737-9261-41bb-aa5c-0d87303b4749', '310', 3, '2BHK - Normal', 954, 2355000, '2026-05-09 09:55:04.469112+00', '00000000-0000-0000-0000-000000000002', false, 'available'),
 	('cf590b5c-b005-4844-aa4b-2e1a9c1cd77f', '111', 1, '1 Bedroom', 1004.49, 1152000, '2026-05-24 11:37:24.709528+00', '00000000-0000-0000-0000-000000000001', false, 'sold'),
 	('14a813d7-baa1-4bda-a954-0fe91bc96224', '112', 1, '1 Bedroom', 1093.60, 1220000, '2026-05-24 11:37:24.709528+00', '00000000-0000-0000-0000-000000000001', false, 'sold'),
 	('efd82c26-2c68-4899-b0ba-d842c872201d', '201', 2, 'Studio', 403.75, 584000, '2026-05-24 11:37:24.709528+00', '00000000-0000-0000-0000-000000000001', false, 'sold'),
-	('cf4fe737-9261-41bb-aa5c-0d87303b4749', '310', 3, '2BHK - Normal', 954, 2355000, '2026-05-09 09:55:04.469112+00', '00000000-0000-0000-0000-000000000002', false, 'reserved'),
 	('af252240-18a5-4e1f-a69f-ec5c07cae0b5', '101', 1, '3BHK', 1582, 3188000, '2026-05-09 09:55:04.469112+00', '00000000-0000-0000-0000-000000000002', false, 'available'),
 	('a99ac6cd-7b2d-4229-b1a1-f33a24eecf51', '202', 2, 'Studio', 405.32, 586000, '2026-05-24 11:37:24.709528+00', '00000000-0000-0000-0000-000000000001', false, 'sold'),
 	('785b996e-ebae-420a-8081-e5fe15e1499a', '805', 8, '2BHK - Normal', 987, 2675000, '2026-05-24 11:00:46.59217+00', '00000000-0000-0000-0000-000000000002', false, 'sold'),
@@ -3108,6 +3113,7 @@ INSERT INTO "public"."units" ("id", "unit_no", "floor", "unit_type", "area_sqft"
 	('1a0fd022-7f8b-43bc-9d4b-8d7daa519503', '214', 2, '1 Bedroom', 1042.69, 1239000, '2026-05-24 11:37:24.709528+00', '00000000-0000-0000-0000-000000000001', false, 'sold'),
 	('d8bade16-6537-4c1b-ae36-9ea9544c67de', '304', 3, '1 Bedroom', 764.77, 910000, '2026-05-24 11:37:24.709528+00', '00000000-0000-0000-0000-000000000001', false, 'sold'),
 	('8dbe8a84-429a-419e-8e6e-190489fadce9', '308', 3, '1 Bedroom', 878.37, 1039000, '2026-05-24 11:37:24.709528+00', '00000000-0000-0000-0000-000000000001', false, 'sold'),
+	('072ad560-c907-4be6-82a6-a6e8cd11f653', '710', 7, '2BHK - Normal', 954, 2645000, '2026-05-09 09:55:04.469112+00', '00000000-0000-0000-0000-000000000002', false, 'available'),
 	('d0fe1146-f1ea-4ca2-9c96-54954c34a4b2', '606', 6, '2BHK - Normal', 987, 2575000, '2026-05-09 09:55:04.469112+00', '00000000-0000-0000-0000-000000000002', true, 'available'),
 	('85a5227c-a64f-4964-8be9-a04d01cad8eb', '709', 7, '1BHK Sky Loft - Small', 881, 2178000, '2026-05-09 09:55:04.469112+00', '00000000-0000-0000-0000-000000000002', true, 'available'),
 	('c591b936-ae49-446d-843b-3d2c150b39f5', '102', 1, '3BHK', 1583, 3188000, '2026-05-09 09:55:04.469112+00', '00000000-0000-0000-0000-000000000002', false, 'available'),
@@ -3121,9 +3127,9 @@ INSERT INTO "public"."units" ("id", "unit_no", "floor", "unit_type", "area_sqft"
 	('20cf5c6d-66f7-432f-99d1-a80f67d611fd', '507', 5, '2BHK + Maid', 1483, 3250000, '2026-05-09 09:55:04.469112+00', '00000000-0000-0000-0000-000000000002', false, 'available'),
 	('0d3e45a5-7f4b-4565-b637-d244d632e73a', '509', 5, '1BHK Sky Loft - Small', 881, 2086000, '2026-05-09 09:55:04.469112+00', '00000000-0000-0000-0000-000000000002', false, 'reserved'),
 	('29d31bcb-8269-4c34-a743-cfdfa67cb003', '203', 2, '2BHK - Normal', 986, 2210000, '2026-05-09 09:55:04.469112+00', '00000000-0000-0000-0000-000000000002', false, 'reserved'),
-	('072ad560-c907-4be6-82a6-a6e8cd11f653', '710', 7, '2BHK - Normal', 954, 2645000, '2026-05-09 09:55:04.469112+00', '00000000-0000-0000-0000-000000000002', false, 'reserved'),
 	('997ec022-1543-4bdd-8903-52b7326a6175', '213', 2, '1 Bedroom', 725.23, 968000, '2026-05-24 11:37:24.709528+00', '00000000-0000-0000-0000-000000000001', false, 'sold'),
 	('77712c57-4978-442b-9e00-45cecc195993', '708', 7, '1BHK Sky Loft - Large B', 1422, 2378970, '2026-05-09 09:55:04.469112+00', '00000000-0000-0000-0000-000000000002', false, 'reserved'),
+	('69e25539-8922-4474-9e22-13dcc10f878e', '401', 4, '2BHK + Maid', 1467, 2860000, '2026-05-09 09:55:04.469112+00', '00000000-0000-0000-0000-000000000002', false, 'sold'),
 	('7d4d199e-ef8e-4eed-8071-0d58d7fdb56a', '305', 3, '1BHK Sky Loft - Large A', 1283, 2099000, '2026-05-09 09:55:04.469112+00', '00000000-0000-0000-0000-000000000002', false, 'sold'),
 	('1313de37-6926-45fe-9c4a-ecfd8dfd3dfb', '404', 4, '2BHK + Maid', 1508, 3000000, '2026-05-09 09:55:04.469112+00', '00000000-0000-0000-0000-000000000002', false, 'sold'),
 	('7cd82060-ce6c-4f74-b313-bd332f090fa1', '508', 5, '1BHK Sky Loft - Large B', 1423, 2304000, '2026-05-09 09:55:04.469112+00', '00000000-0000-0000-0000-000000000002', false, 'sold'),
@@ -3138,7 +3144,6 @@ INSERT INTO "public"."units" ("id", "unit_no", "floor", "unit_type", "area_sqft"
 	('42431ec2-5dde-4cf2-baf9-985b090ea104', '104', 1, '1BHK Sky Loft - Small', 880, 1889000, '2026-05-09 09:55:04.469112+00', '00000000-0000-0000-0000-000000000002', false, 'sold'),
 	('5f01541f-7d18-47a4-ac1d-36ff2e227d0d', '403', 4, 'Studio', 407.64, 596000, '2026-05-24 11:37:24.709528+00', '00000000-0000-0000-0000-000000000001', false, 'sold'),
 	('4a946d21-7433-401e-bdda-ff1b74d64fca', '405', 4, 'Studio', 415.19, 596000, '2026-05-24 11:37:24.709528+00', '00000000-0000-0000-0000-000000000001', false, 'sold'),
-	('69e25539-8922-4474-9e22-13dcc10f878e', '401', 4, '2BHK + Maid', 1467, 2860000, '2026-05-09 09:55:04.469112+00', '00000000-0000-0000-0000-000000000002', false, 'reserved'),
 	('2e8bfc29-8848-41fc-adcf-d0a5e2fbd786', '406', 4, 'Studio', 417.31, 599000, '2026-05-24 11:37:24.709528+00', '00000000-0000-0000-0000-000000000001', false, 'sold'),
 	('93657a55-f68d-4b46-9a90-f6a04c1d8b04', '407', 4, 'Studio', 419.67, 610000, '2026-05-24 11:37:24.709528+00', '00000000-0000-0000-0000-000000000001', false, 'sold'),
 	('9c7067f6-345e-48cd-ad0d-a0af7fb06ab9', '105', 1, '1BHK Sky Loft - Large A', 1283, 2059000, '2026-05-09 09:55:04.469112+00', '00000000-0000-0000-0000-000000000002', false, 'sold'),
@@ -3675,7 +3680,12 @@ INSERT INTO "public"."crm_lead_activities" ("id", "lead_id", "author_id", "autho
 	('b49d35c6-b1e2-409a-ae84-9f5678a2275c', '1254b3e1-5c59-4a6a-829c-5f3473553095', '55826e6e-bbb7-40e0-b83b-68fc0d1f629f', 'Swizel Fernandes', 'note', '2026-06-17 10:27:00+00', 'Followed up to set up meeting - No Response', '2026-06-18 06:28:08.437071+00', NULL, false, NULL, NULL, NULL, '{}', NULL),
 	('6a5780e3-64c7-4bab-a0a7-f255421177e6', '1254b3e1-5c59-4a6a-829c-5f3473553095', '55826e6e-bbb7-40e0-b83b-68fc0d1f629f', 'Swizel Fernandes', 'task', '2026-06-16 11:43:12.45+00', 'Need to follow up for a meeting set up with Mohammed', '2026-06-16 11:43:12.956257+00', '2026-06-18 06:00:00+00', true, NULL, '55826e6e-bbb7-40e0-b83b-68fc0d1f629f', 'Swizel Fernandes', '{}', NULL),
 	('feb44c32-0332-49ae-8a1a-84801e9ad621', '1254b3e1-5c59-4a6a-829c-5f3473553095', '55826e6e-bbb7-40e0-b83b-68fc0d1f629f', 'Swizel Fernandes', 'note', '2026-06-18 06:28:00+00', 'Spoke over the phone with Helal, He said he needs to dicuss with his partner and he will get back to me', '2026-06-18 06:28:39.749434+00', NULL, false, NULL, NULL, NULL, '{}', NULL),
-	('a0b2dd25-612f-481d-81a5-a0f9a81e43f4', 'f0ab5f5d-7458-4b9a-9f5f-22bf9c7bb48a', '55826e6e-bbb7-40e0-b83b-68fc0d1f629f', 'Swizel Fernandes', 'note', '2026-07-01 06:18:00+00', 'Meeting set up with Mohammed for 2nd July at OBG SC', '2026-07-01 08:40:12.942145+00', NULL, false, NULL, NULL, NULL, '{}', NULL);
+	('a0b2dd25-612f-481d-81a5-a0f9a81e43f4', 'f0ab5f5d-7458-4b9a-9f5f-22bf9c7bb48a', '55826e6e-bbb7-40e0-b83b-68fc0d1f629f', 'Swizel Fernandes', 'note', '2026-07-01 06:18:00+00', 'Meeting set up with Mohammed for 2nd July at OBG SC', '2026-07-01 08:40:12.942145+00', NULL, false, NULL, NULL, NULL, '{}', NULL),
+	('ba011e04-afaa-44e3-b185-c90c3a4774d6', NULL, '55826e6e-bbb7-40e0-b83b-68fc0d1f629f', 'Swizel Fernandes', 'note', '2026-11-30 07:32:00+00', 'Client had completed SPA signing on 26th October and was sent for Developer Signing & Stamp on the same day. As per new instructions by developer SPA needed to show original Unit Price so SPA Pages 2&3 were sent back to client for re-signing along with accelerated payment benefit letter. Client was travelling and unable to sign so chasing the external agent to get the client to sign.', '2026-11-30 07:36:01.480242+00', NULL, false, NULL, NULL, NULL, '{}', 'cf800611-8c2e-4c03-b794-1bfaec0f73c3'),
+	('1703b514-1ea5-4236-97fa-5059ed3db783', NULL, '55826e6e-bbb7-40e0-b83b-68fc0d1f629f', 'Swizel Fernandes', 'note', '2026-11-30 07:37:00+00', 'Client completed 19.99% payment on 26th November. Chasing client to sign SPA Pages 30 & 31 as signatures are missing', '2026-11-30 07:37:57.387999+00', NULL, false, NULL, NULL, NULL, '{}', 'ca342ed5-8d95-42fe-90fe-28034a8bea5f'),
+	('920733a6-9c63-4f98-bd45-c553f5add634', NULL, '55826e6e-bbb7-40e0-b83b-68fc0d1f629f', 'Swizel Fernandes', 'note', '2026-11-30 07:39:00+00', 'SPA fully signed by both parties on 26th August, Pending 4% DLD & Admin Fees, Client is requested time till 25-26th December, Same as been approved by Developer to complete all pending payments no later than 22nd December.', '2026-11-30 07:41:48.837097+00', NULL, false, NULL, NULL, NULL, '{}', '00533d5f-f4e0-41f1-883f-5d4941cf2028'),
+	('bc6d0906-5bae-4080-bc39-304908c0d34a', NULL, '55826e6e-bbb7-40e0-b83b-68fc0d1f629f', 'Swizel Fernandes', 'note', '2026-11-30 08:30:00+00', 'Management approved the client''s extension request, subject to settlement of the outstanding AED 113,500 by 22 December 2026 (revised final deadline)', '2026-11-30 08:30:19.692761+00', NULL, false, NULL, NULL, NULL, '{}', '00533d5f-f4e0-41f1-883f-5d4941cf2028'),
+	('2a76dac6-6678-49c2-80e8-9228aca1a678', NULL, '55826e6e-bbb7-40e0-b83b-68fc0d1f629f', 'Swizel Fernandes', 'note', '2026-11-30 11:28:00+00', 'Approved Payment Plan As per your proposed arrangement, the payments will be made as follows:  1 October 2026: AED 137,450.66  1 December 2026: AED 137,450.66  1 February 2027: AED 137,450.68', '2026-11-30 11:30:28.412059+00', NULL, false, NULL, NULL, NULL, '{}', '44078a66-c649-4edd-bfc2-9eead64fbd59');
 
 
 --
@@ -5012,7 +5022,6 @@ INSERT INTO "public"."payment_certificate_items" ("id", "cert_id", "boq_item_id"
 --
 
 INSERT INTO "public"."unit_sales" ("id", "unit_id", "status", "buyer_name", "sale_date", "sold_price", "discount_amount", "commission_pct", "broker_name", "brokerage_name", "spa_status", "spa_date", "oqood_status", "oqood_date", "created_at", "updated_at") VALUES
-	('7107ff6f-ee9c-473a-bce6-71fe071ecb43', '69e25539-8922-4474-9e22-13dcc10f878e', 'reserved', 'Antony John Kingsley', '2026-07-01', 2688400, 171600, 9, 'Svitlana Shved', 'M&M Real Estate LLC', 'not_signed', NULL, 'not_registered', NULL, '2026-07-03 14:15:33.964825+00', '2026-07-03 14:15:34.189+00'),
 	('d681d9f1-1d62-4b6e-b0dc-fd27e1aacd60', 'dca48f11-e598-4b29-b4f8-fbd3b4ff3a2e', 'sold', NULL, NULL, 589000, 0, 0, NULL, NULL, 'fully_signed', NULL, 'registered', NULL, '2026-05-24 11:37:24.709528+00', '2026-10-13 06:44:38.433+00'),
 	('5d58e92f-cad5-4adb-a411-45a3b7496a93', '997ec022-1543-4bdd-8903-52b7326a6175', 'sold', NULL, NULL, 929280, 38720, 9, 'Svitlana Shved', NULL, 'fully_signed', NULL, 'registered', NULL, '2026-09-15 13:06:07.291827+00', '2026-10-13 06:40:24.145+00'),
 	('eca29330-658f-4158-9dcd-948e687e4e4e', '14a813d7-baa1-4bda-a954-0fe91bc96224', 'sold', NULL, NULL, 1220000, 0, 0, NULL, NULL, 'fully_signed', NULL, 'registered', NULL, '2026-05-24 11:37:24.709528+00', '2026-10-13 06:53:13.593+00'),
@@ -5051,6 +5060,7 @@ INSERT INTO "public"."unit_sales" ("id", "unit_id", "status", "buyer_name", "sal
 	('574c2d6e-1a87-404d-8fb4-a0b258ff7a65', '48319be3-e263-4c93-bb80-a24b847d4bbe', 'sold', NULL, NULL, 661500, 0, 0, NULL, NULL, 'fully_signed', NULL, 'registered', NULL, '2026-05-24 11:37:24.709528+00', '2026-10-13 06:56:05.281+00'),
 	('0a686adc-6d4f-4416-b0f2-2ee473f26466', 'cb518dc9-e65d-4ed8-9c6d-389d6f816458', 'sold', NULL, NULL, 608000, 0, 0, NULL, NULL, 'fully_signed', NULL, 'registered', NULL, '2026-05-24 11:37:24.709528+00', '2026-10-13 06:56:16.423+00'),
 	('6dcf0e00-0808-4299-a191-dc3c0ed0bf35', '4ae18108-1333-4321-86df-736e914ec556', 'sold', NULL, NULL, 978000, 0, 0, NULL, NULL, 'fully_signed', NULL, 'registered', NULL, '2026-05-24 11:37:24.709528+00', '2026-10-13 06:57:11.118+00'),
+	('7107ff6f-ee9c-473a-bce6-71fe071ecb43', '69e25539-8922-4474-9e22-13dcc10f878e', 'sold', NULL, '2026-07-01', 2688400, 171600, 9, 'Svitlana Shved', 'M&M Real Estate LLC', 'fully_signed', NULL, 'not_registered', NULL, '2026-07-03 14:15:33.964825+00', '2026-11-30 07:39:16.649+00'),
 	('2e0c65cd-74df-47b6-9958-d4864dfccf10', 'c69dd218-2132-4be7-999f-d01b484d40c1', 'sold', 'Andre Mahmoud Maan El Darwich', NULL, 986000, 0, 0, NULL, NULL, 'not_signed', NULL, 'not_registered', NULL, '2026-05-24 11:37:24.709528+00', '2026-05-24 11:37:24.709528+00'),
 	('86a03e1b-923e-47aa-af82-688016204110', 'e112a607-89ea-408f-98e1-3d6d5eac415f', 'sold', NULL, '2026-07-03', 2190000, 152000, 9, 'Julian Peter Roverato', 'Phoenix Homes Real Estate Brokers LLC', 'fully_signed', '2026-07-09', 'registered', '2026-07-10', '2026-07-03 14:16:21.104367+00', '2026-07-10 11:05:26.686+00'),
 	('e4969169-e7f9-4b91-ad9c-d20f477c2079', 'f41f20af-f13d-4468-a65d-ae5384eec724', 'sold', 'Faiq Mehtab', NULL, 930120, 80880, 0, NULL, NULL, 'not_signed', NULL, 'not_registered', NULL, '2026-05-24 11:37:24.709528+00', '2026-05-24 11:37:24.709528+00'),
@@ -5126,14 +5136,12 @@ INSERT INTO "public"."unit_sales" ("id", "unit_id", "status", "buyer_name", "sal
 	('0862ce9e-50a9-45b6-a8c9-d0043f25e55c', 'e39d29dd-8bea-4ab2-b48d-3924a4f49326', 'sold', NULL, '2026-02-23', 2250000, 0, 8, 'Aneesh Bagga', 'Move Homes Real Estate Brokers LLC', 'fully_signed', '2026-03-26', 'registered', '2026-04-07', '2026-06-06 14:51:13.965591+00', '2026-07-07 13:59:09.143+00'),
 	('2442db9b-2db4-490b-900b-a78f8fe59e91', 'bc839f2b-2f5c-47bb-842b-55b6228fbf87', 'sold', NULL, '2026-01-29', 2483000, 0, 8, 'Aaliyah Pangan', 'Trim Executive Real Estate LLC', 'fully_signed', '2026-02-26', 'registered', '2026-04-07', '2026-06-06 14:51:15.760529+00', '2026-07-07 13:59:24.384+00'),
 	('75f1e767-426a-4037-9551-843a5f37f536', 'b145d062-ac08-4063-92b1-0783617ee5c3', 'sold', NULL, '2026-03-05', 1991300, 40700, 8, 'Rohit Agarwalla', 'P E R A Real Estate LLC', 'fully_signed', '2026-04-07', 'registered', '2026-04-07', '2026-06-06 14:51:16.619542+00', '2026-07-07 14:00:05.905+00'),
-	('cd12ad59-7d42-4b26-bb96-88a9fa63bcfd', 'cf4fe737-9261-41bb-aa5c-0d87303b4749', 'reserved', NULL, '2026-02-12', 2355000, 0, 8, 'Aneesh Bagga', 'Move Homes Real Estate Brokers LLC', 'not_signed', NULL, 'not_registered', NULL, '2026-06-06 14:51:15.069285+00', '2026-07-07 06:19:37.196+00'),
 	('f7e38e65-9a6c-48d1-9fa0-a190bd9cac19', 'e53e1d24-116f-4006-bd62-9b5a0902cbb5', 'sold', NULL, '2026-02-23', 1939000, 0, 8, 'Aaliyah Pangan', 'Ocley Properties LLC', 'fully_signed', '2026-05-04', 'registered', '2026-05-05', '2026-06-06 14:51:13.339389+00', '2026-07-07 06:42:46.547+00'),
 	('8b12dca6-ff4e-4605-aea2-a16624055270', '510eef1f-4fe8-4e8e-b534-1bfdeeaffb2a', 'sold', 'Jiri Mohyla', '2026-02-24', 2199000, 0, 8, 'Aneesh Bagga', 'Move Homes Real Estate Brokers LLC', 'fully_signed', NULL, 'registered', NULL, '2026-06-06 14:51:16.843224+00', '2026-06-06 14:51:16.843224+00'),
 	('3c6159a5-02cb-4464-b0a9-289f43649377', '23e0aa82-3627-4d1e-91f6-60ff0dfc27a2', 'sold', NULL, '2026-02-06', 1966000, 0, 8, 'Aneesh Bagga', 'Move Homes Real Estate Brokers LLC', 'fully_signed', '2026-03-26', 'registered', '2026-04-07', '2026-06-06 14:51:14.197603+00', '2026-07-03 14:27:03.412+00'),
 	('e5441cb2-8d39-41e7-a9ea-b2d7cb70ab38', '77712c57-4978-442b-9e00-45cecc195993', 'reserved', NULL, '2026-10-15', 2306880, 72090, 8, 'Rasheed Khan', 'Primal Alliance Real Estate LLC', 'not_signed', NULL, 'not_registered', NULL, '2026-06-06 14:51:20.251284+00', '2026-10-13 13:04:04.025+00'),
 	('82add9c6-9063-4354-b614-c5ea037d73d4', 'f0c78659-bd39-4615-904e-99918132c7a0', 'blocked_by_developer', 'Zoheb Siraj', NULL, 3228000, 0, 0, NULL, NULL, 'not_signed', NULL, 'not_registered', NULL, '2026-06-06 14:58:28.687287+00', '2026-06-06 14:58:28.687287+00'),
 	('7076d35e-1fa5-4c1d-ba73-0818d7673706', 'b1197bae-bf00-4bc3-a2af-b2bf83427401', 'blocked_by_developer', 'Saif Siddiqui', NULL, 3499000, 0, 0, NULL, NULL, 'not_signed', NULL, 'not_registered', NULL, '2026-06-06 14:58:31.009409+00', '2026-06-06 14:58:31.009409+00'),
-	('3b999743-01cf-4dc5-ae71-4632cab5d5ca', '072ad560-c907-4be6-82a6-a6e8cd11f653', 'reserved', NULL, NULL, 2380500, 264500, 0, 'Aneesh Bagga', NULL, 'not_signed', NULL, 'not_registered', NULL, '2026-06-06 14:58:31.42816+00', '2026-07-07 13:49:37.488+00'),
 	('5a18292c-c427-4582-b4ce-341fc54319d7', '785b996e-ebae-420a-8081-e5fe15e1499a', 'sold', NULL, '2026-01-28', 2407500, 267500, 8, 'Aneesh Bagga', 'O B G Real Estate LLC', 'not_signed', NULL, 'not_registered', NULL, '2026-06-06 14:58:31.871889+00', '2026-07-07 13:58:24.272+00');
 
 
@@ -5146,13 +5154,6 @@ INSERT INTO "public"."payment_milestones" ("id", "unit_sale_id", "milestone_name
 	('f81fa9e6-a07a-4902-924b-b9d8951a2bc3', 'bf770976-8e63-43fa-9a7c-cf6c886721a6', '1st Instalment', 223000, 10, '2026-01-15', 1),
 	('d21cd3fa-cc93-41e9-bd21-cc35290b8e49', 'bf770976-8e63-43fa-9a7c-cf6c886721a6', '2nd Instalment', 223000, 10, '2026-06-15', 2),
 	('515c9b1d-a154-4d93-91fd-6532355d4ed8', 'bf770976-8e63-43fa-9a7c-cf6c886721a6', '3rd Instalment', 111500, 5, '2026-12-15', 3),
-	('392ec251-a610-433f-8bb0-46e5d285f4af', 'cd12ad59-7d42-4b26-bb96-88a9fa63bcfd', 'Booking Deposit', 235500, 10, '2026-02-12', 0),
-	('6070d515-a27c-4797-a052-4fe832b413d1', 'cd12ad59-7d42-4b26-bb96-88a9fa63bcfd', '1st Instalment', 235500, 10, '2026-03-14', 1),
-	('198817c9-5453-4a7a-9f6e-1498c9260ba3', 'cd12ad59-7d42-4b26-bb96-88a9fa63bcfd', '2nd Instalment', 235500, 10, '2026-06-15', 2),
-	('fd93f3e0-dbe4-4b55-bce2-ff807d001d38', 'cd12ad59-7d42-4b26-bb96-88a9fa63bcfd', '3rd Instalment', 117750, 5, '2026-12-15', 3),
-	('9cf77f7b-f4cd-4e3a-846c-7ae8f5766ff0', 'cd12ad59-7d42-4b26-bb96-88a9fa63bcfd', '4th Instalment', 117750, 5, '2027-04-15', 4),
-	('a677348f-ffb3-45aa-acf1-4fe0bc7f3d48', 'cd12ad59-7d42-4b26-bb96-88a9fa63bcfd', '5th Instalment', 117750, 5, '2027-08-15', 5),
-	('dd0962e8-4740-4db5-97b5-377c887c0210', 'cd12ad59-7d42-4b26-bb96-88a9fa63bcfd', 'Final Instalment', 1295250, 55, '2028-06-30', 6),
 	('0100469d-8afe-4f5e-aace-3d5dcc98f11c', 'bf770976-8e63-43fa-9a7c-cf6c886721a6', '4th Instalment', 111500, 5, '2027-04-15', 4),
 	('d8f64423-5407-478e-af41-cdd29e0c32b2', 'bf770976-8e63-43fa-9a7c-cf6c886721a6', '5th Instalment', 111500, 5, '2027-08-15', 5),
 	('2127fec9-4339-4dfc-bfea-1a79aa8a0d8a', 'bf770976-8e63-43fa-9a7c-cf6c886721a6', 'Handover', 1226500, 55, '2028-06-30', 6),
@@ -5232,10 +5233,6 @@ INSERT INTO "public"."payment_milestones" ("id", "unit_sale_id", "milestone_name
 	('7f58b3ef-da7c-4e5f-8d78-98e031ac41a1', '8421d39d-04c6-4dbd-9343-9479f860195d', 'Handover', 0, 30, NULL, 3),
 	('17f65cd7-2dcd-414e-8ff1-e2b3fd38b205', '43141cb1-ce62-411a-9eb9-98d92bd58acf', 'Booking Deposit', 196084, 10, '2026-06-19', 0),
 	('d90a3f3b-3476-4553-be9c-478b91df8d5a', '43141cb1-ce62-411a-9eb9-98d92bd58acf', '1st Instalment', 196084, 10, '2026-08-01', 1),
-	('195fb773-9fbe-4e00-b9ac-e264e4d7c14f', '7107ff6f-ee9c-473a-bce6-71fe071ecb43', 'Booking Deposit', 268840, 10, NULL, 0),
-	('d6458387-7b2f-43f8-b884-ef5d0901f8f8', '7107ff6f-ee9c-473a-bce6-71fe071ecb43', '1st Instalment', 806520, 30, NULL, 1),
-	('4f935584-db0d-4824-89ea-5faa44568403', '7107ff6f-ee9c-473a-bce6-71fe071ecb43', '2nd Instalment', 806520, 30, NULL, 2),
-	('0ed67baf-d8b2-48ac-ac9c-310c434d0543', '7107ff6f-ee9c-473a-bce6-71fe071ecb43', 'Handover', 806520, 30, NULL, 3),
 	('7eb321c7-042f-445a-8ae4-3a51c59934a3', 'd0108350-582f-4ad2-a167-489ea597d755', 'Booking Deposit', 0, 10, NULL, 0),
 	('b7afb128-d7ce-48a5-9a43-cbb638d4c8d0', 'd0108350-582f-4ad2-a167-489ea597d755', '1st Instalment', 0, 30, NULL, 1),
 	('0fe1ede0-32be-4cd0-b03c-c62e754e9d2b', 'd0108350-582f-4ad2-a167-489ea597d755', '2nd Instalment', 0, 30, NULL, 2),
@@ -5288,10 +5285,6 @@ INSERT INTO "public"."payment_milestones" ("id", "unit_sale_id", "milestone_name
 	('02b61499-4657-47a1-bd5e-ff354eddd359', '4f325edb-e1d8-4941-bb4c-0e153135dc7d', '2nd Instalment', 106080, 5, '2027-01-01', 2),
 	('b85e730f-eebc-40ec-b0fb-af99b2b6debe', '4f325edb-e1d8-4941-bb4c-0e153135dc7d', '3rd Instalment', 106080, 5, '2027-06-01', 3),
 	('c8847432-f33b-4e1f-a6da-ba4153848ee8', '4f325edb-e1d8-4941-bb4c-0e153135dc7d', 'Handover', 1485120, 70, '2028-06-30', 4),
-	('55818e4a-a732-4e0d-8d2a-7825689a33ce', '3b999743-01cf-4dc5-ae71-4632cab5d5ca', 'Booking Deposit', 833175, 35, '2026-01-28', 0),
-	('7256ee0e-4766-4553-8902-9dee19b37a3d', '3b999743-01cf-4dc5-ae71-4632cab5d5ca', '1st Instalment', 119025, 5, '2027-04-15', 1),
-	('d91f13cd-9c9e-4d9b-bdc9-645ca6c15f03', '3b999743-01cf-4dc5-ae71-4632cab5d5ca', '2nd Instalment', 119025, 5, '2027-08-15', 2),
-	('532bf66c-0034-4cd0-81a4-02d92fbee7a7', '3b999743-01cf-4dc5-ae71-4632cab5d5ca', 'Handover', 1309275, 55, '2028-06-30', 3),
 	('8b9d1c78-9c06-4ac1-ba48-ffecd57f7665', '5a18292c-c427-4582-b4ce-341fc54319d7', 'Booking Deposit', 842625, 35, '2026-01-28', 0),
 	('7c2e1ff1-fc76-43e7-902a-0c3153ca7e9f', '5a18292c-c427-4582-b4ce-341fc54319d7', '1st Instalment', 120375, 5, '2027-04-15', 1),
 	('02f9817a-bfa2-485f-9de2-78f14d7f334c', '5a18292c-c427-4582-b4ce-341fc54319d7', '2nd Instalment', 120375, 5, '2027-08-15', 2),
@@ -5388,7 +5381,11 @@ INSERT INTO "public"."payment_milestones" ("id", "unit_sale_id", "milestone_name
 	('a40830e0-1bef-4536-a4d2-1c8ec3c22845', 'fac5a869-b2d5-4d73-954a-6341399ccc8a', '1st Instalment', 206226, 10, '2026-12-25', 1),
 	('3b7a10d5-02a3-4029-bd50-e2a988656091', 'fac5a869-b2d5-4d73-954a-6341399ccc8a', '2nd Instalment', 103113, 5, '2027-01-01', 2),
 	('149043d8-8a0e-4d06-8b47-283381c4b0c8', 'fac5a869-b2d5-4d73-954a-6341399ccc8a', '3rd Instalment', 103113, 5, '2027-01-01', 3),
-	('a5e5403a-fca6-4d65-a271-102b4c588c72', 'fac5a869-b2d5-4d73-954a-6341399ccc8a', 'Handover', 1443582, 70, '2028-06-30', 4);
+	('a5e5403a-fca6-4d65-a271-102b4c588c72', 'fac5a869-b2d5-4d73-954a-6341399ccc8a', 'Handover', 1443582, 70, '2028-06-30', 4),
+	('09417588-2a00-43e7-bbad-6a37b200c7ee', '7107ff6f-ee9c-473a-bce6-71fe071ecb43', 'Booking Deposit', 268840, 10, NULL, 0),
+	('3955f93a-7f52-43ca-baa5-0309af66bbbf', '7107ff6f-ee9c-473a-bce6-71fe071ecb43', '1st Instalment', 806520, 30, NULL, 1),
+	('ff359445-3e54-44f9-b0b3-861ad4de5b55', '7107ff6f-ee9c-473a-bce6-71fe071ecb43', '2nd Instalment', 806520, 30, NULL, 2),
+	('d077f8c5-1c7a-4c07-82a9-a7fc7eabd4bc', '7107ff6f-ee9c-473a-bce6-71fe071ecb43', 'Handover', 806520, 30, NULL, 3);
 
 
 --
@@ -5583,7 +5580,6 @@ INSERT INTO "public"."unit_sale_customers" ("unit_sale_id", "customer_id", "is_p
 	('8b12dca6-ff4e-4605-aea2-a16624055270', '6f64d9c6-ea03-42dc-82bc-b07731545fd0', true, NULL),
 	('82add9c6-9063-4354-b614-c5ea037d73d4', '225a96f6-3121-475a-9749-cc6d05231a2f', true, NULL),
 	('7076d35e-1fa5-4c1d-ba73-0818d7673706', '05896c9f-1b54-4346-bec6-f0c959bd5952', true, NULL),
-	('3b999743-01cf-4dc5-ae71-4632cab5d5ca', '47264335-a348-447a-b624-a00593159917', true, 100),
 	('58949336-5648-456a-82e2-090e7fb4ad14', '2ed9a20c-f65d-4a41-9c69-8cc54b58c71b', true, 100),
 	('2442db9b-2db4-490b-900b-a78f8fe59e91', 'd7586574-0499-4493-b7b5-a88b0721f934', true, 100),
 	('bf770976-8e63-43fa-9a7c-cf6c886721a6', 'c6b8ca14-b2b3-4ae5-af43-15b2be3e7c92', true, 100),
@@ -5597,10 +5593,10 @@ INSERT INTO "public"."unit_sale_customers" ("unit_sale_id", "customer_id", "is_p
 	('6dcf0e00-0808-4299-a191-dc3c0ed0bf35', '6c82b5ac-790b-4882-b809-5ea16e386dc2', true, NULL),
 	('ab62dd97-62e1-4836-8743-72b9b50ab376', '96bb6f74-65ca-4c3f-a256-2de154d0e3e9', true, 100),
 	('11af6e64-7ff3-4bbe-b90a-2aab5a5507dd', 'f4a6372a-a7e8-4216-ba35-6ab1b06d4762', true, 100),
+	('7107ff6f-ee9c-473a-bce6-71fe071ecb43', '00533d5f-f4e0-41f1-883f-5d4941cf2028', true, 100),
 	('b19ff14b-3d0e-47af-8957-49133229d21f', 'f87a81aa-5b89-4547-b34c-3a23ccaf8831', true, 100),
 	('57fbe15a-a882-478c-b450-c1592a9dcd5d', 'd4264335-a07a-48db-b8dd-8b841bd15976', true, 50),
 	('57fbe15a-a882-478c-b450-c1592a9dcd5d', '12014536-ed5d-4cf4-a599-bc38bf60a122', false, 50),
-	('cd12ad59-7d42-4b26-bb96-88a9fa63bcfd', 'b5ab775b-06d0-457a-acb0-a6ac1cd44268', true, NULL),
 	('23fa7e5a-ec39-4f0e-9a19-2903d7dadb64', 'a684abf3-9676-4018-8977-8d41f74fb035', true, 100),
 	('a63d2883-b539-4d54-a4b5-0b1bd436c935', '36593911-6896-4d38-aea9-684b36bddb80', true, 100),
 	('4f325edb-e1d8-4941-bb4c-0e153135dc7d', 'ca342ed5-8d95-42fe-90fe-28034a8bea5f', true, 100),
@@ -5627,7 +5623,6 @@ INSERT INTO "public"."unit_sale_customers" ("unit_sale_id", "customer_id", "is_p
 	('22fa8cdd-71bd-4110-98a7-c8812116cea1', '4440aeed-24f2-4c5f-b3a1-bab91d86c553', true, 100),
 	('e5441cb2-8d39-41e7-a9ea-b2d7cb70ab38', '3e9e8d7f-fc6e-4e24-8783-02ae0ed8662f', true, 50),
 	('e5441cb2-8d39-41e7-a9ea-b2d7cb70ab38', '76e9a022-2e05-477d-a7eb-ea249deb7ddc', false, 50),
-	('7107ff6f-ee9c-473a-bce6-71fe071ecb43', '00533d5f-f4e0-41f1-883f-5d4941cf2028', true, 100),
 	('3c6159a5-02cb-4464-b0a9-289f43649377', '2740561d-fb26-4ff2-83c1-2f2ab289fc86', true, 50),
 	('3c6159a5-02cb-4464-b0a9-289f43649377', 'a146eee2-b8ef-43e8-8ece-0d5d8468aaf3', false, 50);
 
@@ -5995,13 +5990,13 @@ INSERT INTO "storage"."objects" ("id", "bucket_id", "name", "owner", "created_at
 -- Name: refresh_tokens_id_seq; Type: SEQUENCE SET; Schema: auth; Owner: supabase_auth_admin
 --
 
-SELECT pg_catalog.setval('"auth"."refresh_tokens_id_seq"', 1438, true);
+SELECT pg_catalog.setval('"auth"."refresh_tokens_id_seq"', 1443, true);
 
 
 --
 -- PostgreSQL database dump complete
 --
 
--- \unrestrict Vv0ocRaQalyag4asPIfS48r7hy2WeQXHjGCASl7zdHigNyy5cqZ9lN3oaK4bX87
+-- \unrestrict MeVMHYCsXUFGpNXddmWQ273SgGZvwfm0lOKVT4QnjGgnvkwvsBFxXbwqjLOm0Qu
 
 RESET ALL;
